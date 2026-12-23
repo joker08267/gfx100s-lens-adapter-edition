@@ -1,0 +1,11 @@
+*.BIN
+*.bin
+*.zip
+*.elf
+*.o
+*.su
+verified-pair/
+backup-*/
+__pycache__/
+*.pyc
+.DS_Store
